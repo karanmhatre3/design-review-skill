@@ -1,4 +1,4 @@
-# design-review
+# Design Review skill
 
 A Claude Code skill that reviews Figma designs against product requirements (PRD + project docs), creates a review document in Obsidian, and posts actionable comments directly in Figma.
 
